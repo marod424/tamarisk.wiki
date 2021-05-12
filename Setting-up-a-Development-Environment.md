@@ -1,1 +1,3 @@
-# Setting up a Development Environment
+### GitHub Account
+### Clone Repository
+### Connecting to a DB
