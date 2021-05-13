@@ -27,6 +27,13 @@ The following steps are specific to Intellij, but should parallel other IDEs.
 The code base expects a MySQL connection to run.
 Please check out the [MySQL Quickstart](https://github.com/marod424/tamarisk/wiki/MySQL-Quickstart) wiki for detailed instructions on how to connect to a local MySQL DB.
 
+#### Opening the application
+Once you are properly connected to the DB, you are ready to open the application. 
+1. In the run console look for the following log, `Tomcat started on port(s): 8080 (http)`, to confirm that your application is up and running.
+2. Open your browser and navigate to `http://localhost:8080/`
+* **localhost** references your local machine ip (127.0.0.1)
+* **8080** is the server port as configured in our [application.yml](https://github.com/marod424/tamarisk/blob/trunk/src/main/resources/application.yml) file.
+
 ### Collaborate
 You are ready to begin contributing to the repo!
 #### Not sure where to begin? 
