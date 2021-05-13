@@ -1,16 +1,26 @@
-## WIP
-
 The code base expects a MySQL connection to run.
-1. Download and install [MySQL Community Server](https://dev.mysql.com/downloads/mysql/) for your OS. 
-* This will allow you to run a local MySQL server.
+1. Download and install [MySQL Community Server](https://dev.mysql.com/downloads/mysql/) for your OS. This will allow you to run a local MySQL server.
 2. Download [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) for your OS.
 * This will allow you to connect to either a local or remote MySQL server.
 * This will also allow you to create a schema for your local tamarisk database.
 3. In MySQL Workbench, create a new MySQL connection with the following:
-* **hostname ** `127.0.0.1` (your local IP address)
+* **hostname** `127.0.0.1` (your local IP address)
 * **port** `3306`
 * **username** `root`
 * **password** leave this blank, as MySQL defaults an (insecure) root user with no password
+4. Connect as the root user by double clicking the newly created connection.
+5. In the left drawer where it lists **SCHEMAS**, right click and select _Create Schema..._ from the dropdown menu.
+6. Name the schema _tamariskdb_ and click _Apply_ to open the create schema wizard.
+7. Leave the defaults and click _Apply_ and _Finish_ to create the schema.
+8. If you do not see the newly created _tamariskdb_ schema listed in the *SCHEMAS* drawer than click the refresh icon.
+9. Go back to the MySQL Workbench home by clicking the tab with the house icon.
+10. Right click your connection and click _Edit Connection..._
+11. Add the _tamariskdb_ schema to the **Default Schema** option.
+
+
+5. (Optional) It is good security practice to create a root password.
+
+https://dev.mysql.com/doc/refman/8.0/en/resetting-permissions.html
 
 
 install homebrew
