@@ -1,3 +1,5 @@
+## WIP
+
 The code base expects a MySQL connection to run.
 1. Download and install [MySQL Community Server](https://dev.mysql.com/downloads/mysql/) for your OS. 
 * This will allow you to run a local MySQL server.
