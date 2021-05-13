@@ -28,14 +28,16 @@ Gitflow is a workflow that helps developers collaborate a seamless software deve
 #### GitHub Desktop
 * [Creating a branch](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/managing-branches#creating-a-branch) in GitHub Desktop
 * [Publishing a branch](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/managing-branches#publishing-a-branch)
+* [Committing and reviewing changes to your project](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/committing-and-reviewing-changes-to-your-project)
+* [Pushing changes to GitHub](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/pushing-changes-to-github)
 
 ### Creating a Pull Request
 A pull request is a way for your changes to be merged into the trunk. It provides opportunity for review and feedback, thereby protecting the trunk from unreviewed code.
 
 * If you pushed code to a remote branch the main page of the [tamarisk repository](https://github.com/marod424/tamarisk) should prompt you to create a pull request
-* When you create a pull request make sure to select `marod424/tamarisk` as the base **Base Repository**, the branch to merge into as the `base: trunk` and the base to compare as your branch `compare: <your-remote-branch>`.
+* When you create a pull request make sure to select `marod424/tamarisk` as the base **Base Repository**, the branch to merge into as the `base: trunk`, and the base to compare as your personal branch `compare: <your-remote-branch>`.
 * You can find all pull requests under the repo [Pull requests tab](https://github.com/marod424/tamarisk/pulls)
-
+* Pull requests will be reviewed by another collaborator and then merged in if accepted
 
 ### Keeping your local branch up to date
 It is best practice to keep your local branch up to date. This means that you should regularly pull the latest code from the `trunk` into your local branch.
