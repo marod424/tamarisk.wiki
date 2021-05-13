@@ -29,5 +29,7 @@ Please check out the [MySQL Quickstart](https://github.com/marod424/tamarisk/wik
 
 ### Collaborate
 You are ready to begin contributing to the repo!
-**Not sure where to begin?** Check out the wiki home page to familiarize yourself with the project and community of other collaborators.
-**Ready to start coding?** Please check out the [GitFlow Quickstart]() for detailed instructions on how to properly implement code into the repo.
+#### Not sure where to begin? 
+Check out the wiki home page to familiarize yourself with the project and community of other collaborators.
+#### Ready to start coding?
+Please check out the [GitFlow Quickstart](https://github.com/marod424/tamarisk/wiki/GitFlow-Quickstart) for detailed instructions on how to properly implement code into the repo.
