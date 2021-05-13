@@ -1,5 +1,7 @@
 ## GitFlow
-Gitflow is a workflow that helps developers collaborate a seamless software development experience. In this quickstart, we will be borrowing from Gitflow but not following it completely. If you are interested in the finer details, you can read about Gitflow [here](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow#:~:text=The%20overall%20flow%20of%20Gitflow,merged%20into%20the%20develop%20branch).
+Gitflow is a workflow that helps developers collaborate a seamless software development experience. 
+* In this quickstart, we will be borrowing from Gitflow but not following it completely
+* If you are interested in the finer details, you can read about Gitflow [here](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow#:~:text=The%20overall%20flow%20of%20Gitflow,merged%20into%20the%20develop%20branch).
 
 ### Our Git workflow
 
