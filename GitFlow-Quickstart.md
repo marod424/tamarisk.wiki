@@ -11,7 +11,7 @@ Gitflow is a workflow that helps developers collaborate a seamless software deve
 4. Stage changes of code you want to commit
 5. Commit the code to your local branch
 6. Push the changes
-7. Create a pull request
+7. Create a [pull request](https://github.com/marod424/tamarisk/wiki/GitFlow-Quickstart#creating-a-pull-request)
 
 #### CLI
 * `git branch <branch>`
