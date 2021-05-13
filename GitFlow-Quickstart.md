@@ -35,7 +35,7 @@ Gitflow is a workflow that helps developers collaborate a seamless software deve
 A pull request is a way for your changes to be merged into the trunk. It provides opportunity for review and feedback, thereby protecting the trunk from unreviewed code.
 
 * If you pushed code to a remote branch the main page of the [tamarisk repository](https://github.com/marod424/tamarisk) should prompt you to create a pull request
-* When you create a pull request make sure to select `marod424/tamarisk` as the base **Base Repository**, the branch to merge into as the `base: trunk`, and the base to compare as your personal branch `compare: <your-remote-branch>`.
+* When you create a pull request make sure to select `marod424/tamarisk` as the base **Base Repository**, the branch to merge into as the `base: trunk`, and the base to compare as your personal branch `compare: <your-remote-branch>`
 * You can find all pull requests under the repo [Pull requests tab](https://github.com/marod424/tamarisk/pulls)
 * Pull requests will be reviewed by another collaborator and then merged in if accepted
 
