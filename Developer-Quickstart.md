@@ -37,6 +37,6 @@ Once you are properly connected to the DB, you are ready to open the application
 ### Collaborate
 You are ready to begin contributing to the repo!
 #### Not sure where to begin? 
-Check out the wiki home page to familiarize yourself with the project and community of other collaborators.
+Check out the [wiki home page](https://github.com/marod424/tamarisk/wiki) to familiarize yourself with the project and community of other collaborators.
 #### Ready to start coding?
 Please check out the [GitFlow Quickstart](https://github.com/marod424/tamarisk/wiki/GitFlow-Quickstart) for detailed instructions on how to properly implement code into the repo.
