@@ -20,7 +20,6 @@ Gitflow is a workflow that helps developers collaborate a seamless software deve
 * `git push -u origin <remote-branch>`
   * where `<remote-branch>` is the branch name on the server
   * good practice to choose the same name as your local branch name
-* `git push -u origin <remote-branch>`
 * `git add <file>` to stage files for commit a commit
 * `git commit -m "<commit message>"` to commit staged files
 * `git push` to push local branch to remote branch
