@@ -6,7 +6,7 @@ Gitflow is a workflow that helps developers collaborate a seamless software deve
 ### Our Git workflow
 
 1. Create a local branch that identifies you as the developer (e.g. mrodriguez)
-2. Push the local branch to track a remote branch on the server/origin
+2. Push the local branch to track a remote branch
 3. Write code
 4. Stage changes of code you want to commit
 5. Commit the code to your local branch
